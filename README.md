@@ -67,7 +67,10 @@ Boost efficiency and reduce operational costs by automating repetitive, rule-bas
 
 ## 🌍 Get in Touch
 
-📍 **Location:** Casablanca, Morocco  
+📍 **Address:** 12 Rue Assakhaoui, Hippodrome, Casablanca, Morocco  
+📧 **Email:** contact.ia@wineo.ma  
+📞 **Phone:** +212 522 941 634
+
 🌐 **Explore our repositories** to see our open-source contributions and projects  
 💡 **Interested in collaboration?** Reach out to discuss how AI can transform your business
 
